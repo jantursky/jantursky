@@ -1,4 +1,8 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Ján Turský. I ship mobile apps, web platforms and the backends under them. Bratislava, founder at Apptiary." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Ján Turský. Senior Mobile &amp; Full-Stack Engineer. Bratislava, founder at Apptiary." width="100%"></picture>
+
+I've spent more than ten years designing, building and shipping software, from mobile apps to data-heavy web platforms and the backends behind them. I like to build from first principles and keep boilerplate low.
+
+Apptiary is my small software studio. There I take products from architecture and state management through to delivery.
 
 ## Products
 
@@ -62,4 +66,25 @@
   </tr>
 </table>
 
-[jantursky.com](https://jantursky.com/) · [apptiary.com](https://apptiary.com/)
+## Tech stack
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Mobile</b><br>Native and cross-platform architecture for Android and iOS.</td>
+    <td width="50%" valign="top"><b>Web</b><br>Responsive, observable interfaces and web applications.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Backend and data</b><br>Server environments, REST APIs, relational and cloud data pipelines.</td>
+    <td valign="top"><b>Documents</b><br>Enterprise layouts, typesetting and structured data transformation.</td>
+  </tr>
+</table>
+
+## What I'm working on
+
+- Web platforms, backend pipelines and mobile apps at Apptiary that stay reliable under load
+- A custom visual configurator for the web
+- Performance benchmarking and offline-first workflows
+
+---
+
+Portfolio [jantursky.com](https://jantursky.com/) · Studio [apptiary.com](https://apptiary.com/)
